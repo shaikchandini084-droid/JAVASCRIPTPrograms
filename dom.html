@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+    
+</head>
+<body>
+    
+    <h1 id ="heading">Kodnest</h1>
+    <h2>cod with kodnest</h2>
+    <p >Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+        Fugiat impedit repellat corporis itaque nihil! 
+        Dolore odit architecto commodi quae ipsum ut tempore voluptatum expedita, 
+        ea fuga animi beatae, id consectetur.</p>
+    <p class="italic">Hello! welcome all</p>
+    <button type="submit" onclick="changeText()">click here</button>
+
+    <script>
+        function changeText() {
+        document.getElementsByTagName("h2")[0].style.color = "blue";
+        document.getElementById("heading").style.color = "red";
+        document.getElementsByTagName("p")[1].style.backgroundColor="yellow";
+        let parr = document.getElementsByTagName("p");
+        for (let i =0; i < parr.length; i++) {
+            parr[i].style.color = "red";
+
+             parr[i].style.backgroundColor = "yellow";
+        }
+        document.getElementsByClassName("italic")[0].innerHTML = "<i><b>Hello! welcome all</b></i>";
+        document.querySelector("h2").innerText="Learn with us!";
+         let arr =document.querySelectorAll(".italic");
+         for(let i =0; i <arr.length; i ++) {
+            arr[i].style.color ="red";
+            arr[i].style.fontweight = "40px";
+         }
+    }
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function cube(num) {
+       let res1 = num * num * num;
+       console.log(res1);
+   }
+   cube(3); // outputs 27
+ // function expression
+        const cube1 = function(num) {
+            let res1  = num*num*num;
+            console.log(res1);
+        }
+        cube1(2);
+         {
+        const cube2 =(num) => console.log(num*num*num);
+        cube2(4);
+         }
+        //immediately invokes function Expression(IIFE)
+        (function() {
+            console.log(5*5*5) ;
+        })();
+
+        (function(num) {
+            console.log(num*num*num);
+        })(1);
+
+
+        ((num)=> console.log(num*num*num))
+        (6);
+    </script>
+</body>
+</html>

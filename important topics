@@ -1,0 +1,14 @@
+important topics
+variables-scope of the variables 1.let 2.var,3.const4.tdz(temporural dead zone)
+variable hoisting 2. function hoisting
+functions(aro functions)
+hof  i order function(map,filter,reduce)
+lexical environment 
+clousures
+dom manipulation (1.get element by id 2.elements by classname 3get elements tag name get ekemts by name querry selecter ,query selecter all
+    event handling
+    call backs(event lopps)
+    promises
+    async(important)
+    memory representation(gec(global execution context)) 
+

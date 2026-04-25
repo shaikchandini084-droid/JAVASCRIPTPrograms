@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form>
+        <label>Name:</label>
+        <input type="text" id="Name" oninput="toUpperCaseInput()" name ="name">
+        <br>
+        <br>
+
+        <label>email:</label>
+        <input type="text" id="name" name="email">
+        <br>
+        <br>
+        <label>password:</label>
+        <input type="tel" id="name" name="password">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+
+        <script>
+        function toUpperCaseInput() {
+            const input =  document.getElementById("name");
+            input.value = input.value.toUpperCase();
+        }
+
+
+            f = document.querySelector("form");
+            f.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+
+            let Username = document.getElementById("name").value.trim();
+
+
+            let regex = /^[a-zA-Z]+$/;
+
+
+            if(Username === "") {
+                alert("Should not be empty")
+            }
+            else if(Username.length < 2){
+                alert("Min of 3 cahareters")
+            }
+            else if(Username.length > 100){
+                alert("Max of 100 cahareters")
+            }
+            else if(!regex.test(Username)){
+                alert("Not valid")
+            }
+            else {
+                alert("Vaild")
+            }
+        })
+
+        let  = document.getElementById("name").value.trim();
+
+
+            let regex1 = /^[a-zA-Z0-9]+$/;
+
+
+            if(email === "") {
+                alert("Should not be empty")
+            }
+            
+            else if(!regex.test(email)){
+                alert("Not valid")
+            }
+            else {
+                alert("Vaild")
+            }
+
+            let Username = document.getElementById("name").value.trim();
+
+
+            let regex = /^[a-zA-Z]+$/;
+
+
+            if(Username === "") {
+                alert("Should not be empty")
+            }
+            else if(Username.length < 2){
+                alert("Min of 3 cahareters")
+            }
+            else if(Username.length > 100){
+                alert("Max of 100 cahareters")
+            }
+            else if(!regex.test(Username)){
+                alert("Not valid")
+            }
+            else {
+                alert("Vaild")
+            }
+        
+
+
+
+
+        
+    </script>
+
+
+</body>
+</html>

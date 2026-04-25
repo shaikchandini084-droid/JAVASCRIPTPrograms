@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataTypes</title>
+</head>
+<body>
+    <script>
+
+        //primitive datatypes
+        let age = 10;
+        console.log(typeof age);
+        console.log(typeof 3.12);
+        console.log(typeof 'age');
+        console.log(typeof "a");
+        console.log(typeof 'chandini');
+        console.log(typeof false);
+        let color;
+        console.log(color)
+
+        let name=null;
+        console.log( name);
+
+// loosely typed type coercion
+        let a =10;
+        a = true;
+
+
+        //non primitive datatypes
+        let arr=[1, 2, 3]
+        console.log(arr)
+        console.log(arr[1])
+
+        let person ={
+            name  : "chandini",
+            age : 25
+
+         };
+         console.log(person);
+         console.log(Object.keys(person));
+         console.log(Object.values(person));
+
+         function square  () {
+            let num = 5;
+            let res = num*num;
+            console.log(res);
+         }
+         square();
+
+    </script>
+</body>
+</html>

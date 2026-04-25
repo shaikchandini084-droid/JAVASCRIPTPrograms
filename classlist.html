@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>classical example</title>
+    <style>
+        .heighlight {
+            background-color: yellow;
+            color: blue;
+            font-weight: bolder;
+        }
+    </style>
+</head>
+<body>
+    <h2 id ="text">Hello, World!</h2>
+<button onclick="addHeighlight()">Add Heighlight</button> 
+<button onclick="removeHeighlight()">Remove Heighlight</button> 
+<button onclick="toggleHeighlight()">Toggle Heighlight</button> 
+<button onclick="checkHeighlight()">Check Heighlight</button>  
+
+<script>
+    let text = document.getElementById("text");
+
+    function addHeighlight() {
+        text.classList.add("heighlight");
+    }
+
+     function removeHeighlight() {
+        text.classList.remove("heighlight");
+    }
+
+     function toggleHeighlight() {
+        text.classList.toggle("heighlight");
+    }
+
+     function checkHeighlight() {
+      if(text.classList.contains("heighlight")) {
+      alert("heighlights applied");
+    } else {
+                alert("Highlights not applied");
+            }
+        }
+        
+</script>
+</body>
+</html>

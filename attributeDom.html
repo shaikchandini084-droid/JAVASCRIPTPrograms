@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>000Attr methods</title>
+
+</head>
+<body>
+    <a href="https://www.kodnest.com"id="mylink">Go to kodnest</a>
+    <script>
+        link = document.getElementById("mylink")
+        link.setAttribute("href", "https://www.facebook.com");
+        link.innerText ="Go to Facebook";
+        let url = link.getAttribute("href");
+        link.removeAttribute("href");
+        alert(url)
+    </script>
+</body>
+</html>

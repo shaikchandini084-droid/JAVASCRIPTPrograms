@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add or Remove</title>
+    <style>
+        div {
+            height: 100px;
+            width: 200px;
+            padding: 10px;
+            margin: 10px;
+            border: 2px solid red;
+            background-color: aqua;
+            border-radius: 6px;
+        }
+
+
+        button {
+            color: black;
+            background: linear-gradient(to right, #c29090, #a6a6ef, #ffffd3);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Our DOM</h1>
+    <button onclick="addBox()">add box</button>
+    <button onclick="removeBox()">remove box</button>
+
+
+    <script>
+        function addBox() {
+            b = document.querySelector("body");
+            myDiv = document.createElement("div");
+            b.appendChild(myDiv);
+        }
+
+
+        function removeBox() {
+            x = document.querySelector("body");
+            item = document.querySelector("div");
+            x.removeChild(item);
+        }
+    </script>
+</body>
+</html>

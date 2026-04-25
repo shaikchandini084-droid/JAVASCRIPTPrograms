@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <form>
+        <label>User name:</label>
+        <input type="text" id="name" oninput="toUpperCaseInput()">
+        <br>
+        <br>
+        <input type="submit">
+    </form>
+
+           
+    <script>
+        function toUpperCaseInput() {
+        const input = document.getElementById("name");
+        input.value = input.value.toUpperCase();
+        }
+
+        f = document.querySelector("form");
+        f.addEventListener("sumbit", (e) => {
+            e.preventDefault();
+
+            let regex  = /^[a-zA-Z]+$^/
+            let username = document.getElementById("name");
+            if(input === ""){
+                alert("should not be empty");
+            }
+             else if(username.length < 2) {
+                alert("min of 3 characters");
+             }
+             else if (!regex.test(username)) {
+                alert("max of 3 characters");
+             }
+        })
+    </script>
+</body>
+</html>
